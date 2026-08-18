@@ -1,0 +1,8 @@
+---
+- name: Trabajar con ficheros
+  hosts: all
+  tasks:
+  - name: Crear un fichero vacio
+    file:
+      path: "/tmp/awx-prueba.txt"
+      state: "touch"
